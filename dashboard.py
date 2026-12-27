@@ -13,7 +13,7 @@ def load():
     # Load compressed delivered orders dataset
     d = pd.read_csv(
         "cleaned.csv.gz",
-        compression="gzip",
+        compression=None,
         parse_dates=["ts"]
     )
 
